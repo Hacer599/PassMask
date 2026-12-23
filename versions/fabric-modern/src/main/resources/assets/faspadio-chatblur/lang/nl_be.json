@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Verberg wachtwoordtekens tijdens het typen van aanmeldopdrachten.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Wachtwoorden verbergen: %s",
+  "passmask.config.save_error": "Instellingen konden niet worden opgeslagen. De vorige instelling blijft actief.",
+  "passmask.narration.hidden": "Wachtwoord verborgen",
+  "passmask.config.style": "Maskerstijl",
+  "passmask.config.style_value": "Maskerstijl: %s",
+  "passmask.style.mosaic": "Mozaïek",
+  "passmask.style.soft": "Zachte vervaging",
+  "passmask.style.black": "Effen zwart",
+  "passmask.config.on": "Aan",
+  "passmask.config.off": "Uit"
+}

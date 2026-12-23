@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Ocultar os caracteres dos contrasinais ao escribir comandos de autenticación.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Ocultar contrasinais",
+  "passmask.config.save_error": "Non se puido gardar a configuración. A configuración anterior segue activa.",
+  "passmask.narration.hidden": "Contrasinal oculto",
+  "passmask.config.style": "Estilo de máscara",
+  "passmask.config.style_value": "Estilo de máscara: %s",
+  "passmask.style.mosaic": "Mosaico",
+  "passmask.style.soft": "Desenfoque suave",
+  "passmask.style.black": "Negro uniforme",
+  "passmask.config.on": "Activado",
+  "passmask.config.off": "Desactivado"
+}

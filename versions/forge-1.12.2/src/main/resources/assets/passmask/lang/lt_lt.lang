@@ -1,0 +1,6 @@
+passmask.config.enabled=Slėpti slaptažodžius
+passmask.config.style=Maskavimo stilius
+passmask.style.mosaic=Mozaika
+passmask.style.soft=Švelnus suliejimas
+passmask.style.black=Vientisa juoda
+passmask.config.save_error=Nepavyko išsaugoti nustatymų. Ankstesnis nustatymas vis dar galioja.

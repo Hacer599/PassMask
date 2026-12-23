@@ -1,0 +1,13 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.description": "Kimlik doğrulama komutlarını yazarken parola karakterlerini gizle.",
+  "passmask.config.enabled": "Parolaları gizle",
+  "passmask.config.save_error": "Ayarlar kaydedilemedi. Önceki ayar etkin kalmaya devam ediyor.",
+  "passmask.narration.hidden": "Parola gizlendi",
+  "passmask.config.style": "Maske stili",
+  "passmask.config.style_value": "Maske stili: %s",
+  "passmask.style.mosaic": "Mozaik",
+  "passmask.style.soft": "Yumuşak bulanıklık",
+  "passmask.style.black": "Düz siyah"
+}

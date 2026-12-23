@@ -1,0 +1,13 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.description": "Amaga els caràcters de les contrasenyes en escriure ordres d’autenticació.",
+  "passmask.config.enabled": "Amaga les contrasenyes",
+  "passmask.config.save_error": "No s’ha pogut desar la configuració. La configuració anterior continua activa.",
+  "passmask.narration.hidden": "Contrasenya amagada",
+  "passmask.config.style": "Estil de màscara",
+  "passmask.config.style_value": "Estil de màscara: %s",
+  "passmask.style.mosaic": "Mosaic",
+  "passmask.style.soft": "Desenfocament suau",
+  "passmask.style.black": "Negre sòlid"
+}

@@ -1,0 +1,13 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Folaigh carachtair na bhfocal faire agus orduithe fíordheimhnithe á gclóscríobh.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Folaigh focail faire",
+  "passmask.config.save_error": "Níorbh fhéidir na socruithe a shábháil. Tá an socrú roimhe seo fós i bhfeidhm.",
+  "passmask.narration.hidden": "Focal faire folaithe",
+  "passmask.config.style": "Stíl an mhaisc",
+  "passmask.config.style_value": "Stíl an mhaisc: %s",
+  "passmask.style.mosaic": "Mósáic",
+  "passmask.style.soft": "Doiléiriú bog",
+  "passmask.style.black": "Dubh soladach"
+}

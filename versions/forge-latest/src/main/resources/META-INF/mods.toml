@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[67,)"
+license="All Rights Reserved"
+clientSideOnly=true
+
+[[mods]]
+modId="passmask"
+version="1.0"
+displayName="PassMask"
+authors="faspadio - hoziain_murki"
+logoFile="assets/faspadio-chatblur/icon.png"
+description="Hides authentication passwords in the chat input."
+
+[[dependencies.passmask]]
+modId="forge"
+mandatory=true
+versionRange="[67.0.6,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.passmask]]
+modId="minecraft"
+mandatory=true
+versionRange="[26.4]"
+ordering="NONE"
+side="CLIENT"

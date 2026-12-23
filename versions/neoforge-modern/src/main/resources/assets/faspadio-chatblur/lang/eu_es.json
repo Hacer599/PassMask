@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Ezkutatu pasahitzetako karaktereak autentifikazio-komandoak idaztean.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Ezkutatu pasahitzak",
+  "passmask.config.on": "Piztua",
+  "passmask.config.off": "Itzalita",
+  "passmask.config.save_error": "Ezin izan dira ezarpenak gorde. Aurreko ezarpenak indarrean jarraitzen du.",
+  "passmask.narration.hidden": "Pasahitza ezkutatuta",
+  "passmask.config.style": "Maskararen estiloa",
+  "passmask.config.style_value": "Maskararen estiloa: %s",
+  "passmask.style.mosaic": "Mosaikoa",
+  "passmask.style.soft": "Lausotze leuna",
+  "passmask.style.black": "Beltz uniformea"
+}

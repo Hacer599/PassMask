@@ -1,0 +1,13 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.description": "إخفاء أحرف كلمة المرور أثناء كتابة أوامر المصادقة.",
+  "passmask.config.enabled": "إخفاء كلمات المرور",
+  "passmask.config.save_error": "تعذّر حفظ الإعدادات. لا يزال الإعداد السابق مفعّلًا.",
+  "passmask.narration.hidden": "كلمة المرور مخفية",
+  "passmask.config.style": "نمط القناع",
+  "passmask.config.style_value": "نمط القناع: %s",
+  "passmask.style.mosaic": "فسيفساء",
+  "passmask.style.soft": "تمويه ناعم",
+  "passmask.style.black": "أسود موحّد"
+}

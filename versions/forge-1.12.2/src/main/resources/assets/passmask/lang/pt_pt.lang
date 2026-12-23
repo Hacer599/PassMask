@@ -1,0 +1,6 @@
+passmask.config.enabled=Ocultar palavras-passe
+passmask.config.style=Estilo de ocultação
+passmask.style.mosaic=Mosaico
+passmask.style.soft=Desfocagem suave
+passmask.style.black=Preto sólido
+passmask.config.save_error=Não foi possível guardar as definições. A definição anterior continua ativa.

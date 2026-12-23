@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Ocultar os caracteres da palavra-passe ao escrever comandos de autenticação.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Ocultar palavras-passe: %s",
+  "passmask.config.save_error": "Não foi possível guardar as definições. A definição anterior continua ativa.",
+  "passmask.narration.hidden": "Palavra-passe oculta",
+  "passmask.config.style": "Estilo de ocultação",
+  "passmask.config.style_value": "Estilo de ocultação: %s",
+  "passmask.style.mosaic": "Mosaico",
+  "passmask.style.soft": "Desfocagem suave",
+  "passmask.style.black": "Preto sólido",
+  "passmask.config.on": "Ligado",
+  "passmask.config.off": "Desligado"
+}

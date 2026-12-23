@@ -1,0 +1,6 @@
+passmask.config.enabled=Masquer les mots de passe
+passmask.config.style=Style de masque
+passmask.style.mosaic=Mosaïque
+passmask.style.soft=Flou doux
+passmask.style.black=Noir uni
+passmask.config.save_error=Impossible d’enregistrer les paramètres. Le réglage précédent reste actif.

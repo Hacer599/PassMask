@@ -1,0 +1,6 @@
+passmask.config.enabled=Скриване на паролите
+passmask.config.style=Стил на маската
+passmask.style.mosaic=Мозайка
+passmask.style.soft=Меко размазване
+passmask.style.black=Плътно черно
+passmask.config.save_error=Настройките не можаха да бъдат запазени. Предишната настройка остава активна.

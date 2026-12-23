@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.description": "Sakrij znakove lozinke pri unosu naredbi za autentifikaciju.",
+  "passmask.config.enabled": "Sakrij lozinke",
+  "passmask.config.save_error": "Postavke nije moguće sačuvati. Prethodna postavka ostaje aktivna.",
+  "passmask.narration.hidden": "Lozinka je skrivena",
+  "passmask.config.style": "Stil maske",
+  "passmask.config.style_value": "Stil maske: %s",
+  "passmask.style.mosaic": "Mozaik",
+  "passmask.style.soft": "Blago zamućenje",
+  "passmask.style.black": "Jednobojna crna",
+  "passmask.config.on": "UKLJUČENO",
+  "passmask.config.off": "ISKLJUČENO"
+}

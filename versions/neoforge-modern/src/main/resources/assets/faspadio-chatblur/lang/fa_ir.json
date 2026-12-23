@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "نویسه‌های گذرواژه را هنگام نوشتن فرمان‌های احراز هویت پنهان کنید.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "پنهان کردن گذرواژه‌ها",
+  "passmask.config.on": "روشن",
+  "passmask.config.off": "خاموش",
+  "passmask.config.save_error": "ذخیرهٔ تنظیمات ممکن نشد. تنظیم قبلی همچنان فعال است.",
+  "passmask.narration.hidden": "گذرواژه پنهان است",
+  "passmask.config.style": "سبک پوشش",
+  "passmask.config.style_value": "سبک پوشش: %s",
+  "passmask.style.mosaic": "موزاییکی",
+  "passmask.style.soft": "تاری ملایم",
+  "passmask.style.black": "سیاه یکدست"
+}

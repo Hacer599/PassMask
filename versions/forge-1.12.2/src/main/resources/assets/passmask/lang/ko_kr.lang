@@ -1,0 +1,13 @@
+passmask.config.title=PassMask
+passmask.config.commands=/login | /l | /register | /reg
+passmask.config.description=인증 명령어를 입력할 때 비밀번호 문자를 숨깁니다.
+passmask.config.enabled=비밀번호 숨기기
+passmask.config.save_error=설정을 저장하지 못했습니다. 이전 설정이 계속 적용됩니다.
+passmask.narration.hidden=비밀번호 숨겨짐
+passmask.config.style=마스크 스타일
+passmask.config.style_value=마스크 스타일: %s
+passmask.style.mosaic=모자이크
+passmask.style.soft=부드러운 흐림
+passmask.style.black=단색 검정
+passmask.config.on=켜짐
+passmask.config.off=꺼짐

@@ -1,0 +1,6 @@
+passmask.config.enabled=Şifrələri gizlət
+passmask.config.style=Maska üslubu
+passmask.style.mosaic=Mozaika
+passmask.style.soft=Yumşaq bulanıqlıq
+passmask.style.black=Bütöv qara
+passmask.config.save_error=Parametrləri yadda saxlamaq mümkün olmadı. Əvvəlki parametr qüvvədə qalır.

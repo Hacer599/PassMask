@@ -1,0 +1,6 @@
+passmask.config.enabled=पासवर्ड छिपाएँ
+passmask.config.style=आवरण की शैली
+passmask.style.mosaic=मोज़ेक
+passmask.style.soft=हल्का धुंधलापन
+passmask.style.black=ठोस काला
+passmask.config.save_error=सेटिंग सहेजी नहीं जा सकीं। पिछली सेटिंग अभी भी सक्रिय है।

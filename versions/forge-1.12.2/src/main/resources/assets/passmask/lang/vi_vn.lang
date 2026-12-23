@@ -1,0 +1,6 @@
+passmask.config.enabled=Ẩn mật khẩu
+passmask.config.style=Kiểu che
+passmask.style.mosaic=Khảm
+passmask.style.soft=Làm mờ nhẹ
+passmask.style.black=Đen hoàn toàn
+passmask.config.save_error=Không thể lưu cài đặt. Cài đặt trước đó vẫn có hiệu lực.

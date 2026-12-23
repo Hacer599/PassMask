@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Slēpt paroles rakstzīmes, rakstot autentifikācijas komandas.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Slēpt paroles: %s",
+  "passmask.config.save_error": "Neizdevās saglabāt iestatījumus. Iepriekšējais iestatījums joprojām ir aktīvs.",
+  "passmask.narration.hidden": "Parole paslēpta",
+  "passmask.config.style": "Maskēšanas stils",
+  "passmask.config.style_value": "Maskēšanas stils: %s",
+  "passmask.style.mosaic": "Mozaīka",
+  "passmask.style.soft": "Maigs izpludinājums",
+  "passmask.style.black": "Vienlaidu melns",
+  "passmask.config.on": "Ieslēgts",
+  "passmask.config.off": "Izslēgts"
+}

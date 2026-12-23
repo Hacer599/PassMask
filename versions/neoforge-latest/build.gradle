@@ -1,0 +1,36 @@
+plugins {
+    id 'net.neoforged.moddev' version '2.0.150'
+}
+
+version = '1.0'
+group = 'dev.faspadio.passmask'
+base { archivesName = 'passmask-neoforge-26.3' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+
+neoForge {
+    version = '26.3.0.119'
+    runs { client { client() } }
+    mods { passmask { sourceSet sourceSets.main } }
+}
+
+def clientSources = tasks.register('prepareSharedClientSources', Sync) {
+    from('../../src/client/java') {
+        exclude 'dev/faspadio/passmask/PassMaskClient.java'
+        exclude 'dev/faspadio/passmask/integration/**'
+        filter { line -> line.replace('import net.fabricmc.loader.api.FabricLoader;',
+                'import net.neoforged.fml.loading.FMLPaths;')
+                .replace('FabricLoader.getInstance().getConfigDir()', 'FMLPaths.CONFIGDIR.get()') }
+    }
+    into(layout.buildDirectory.dir('generated/sources/shared-client'))
+}
+
+sourceSets.main {
+    java.srcDir '../../src/main/java'
+    java.srcDir clientSources
+    resources.srcDirs = ['src/main/resources', '../../src/main/resources', '../../src/client/resources']
+    resources.exclude 'fabric.mod.json'
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+java { withSourcesJar() }
+jar { from('../../LICENSE') }

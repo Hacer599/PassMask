@@ -1,0 +1,6 @@
+passmask.config.enabled=Jelszavak elrejtése
+passmask.config.style=Maszk stílusa
+passmask.style.mosaic=Mozaik
+passmask.style.soft=Lágy elmosás
+passmask.style.black=Egyszínű fekete
+passmask.config.save_error=Nem sikerült menteni a beállításokat. Az előző beállítás marad érvényben.

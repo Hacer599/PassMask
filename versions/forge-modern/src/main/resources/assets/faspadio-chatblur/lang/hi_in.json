@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "प्रमाणीकरण कमांड लिखते समय पासवर्ड के अक्षर छिपाएँ।",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "पासवर्ड छिपाएँ",
+  "passmask.config.save_error": "सेटिंग सहेजी नहीं जा सकीं। पिछली सेटिंग अभी भी सक्रिय है।",
+  "passmask.narration.hidden": "पासवर्ड छिपा हुआ है",
+  "passmask.config.style": "आवरण की शैली",
+  "passmask.config.style_value": "आवरण की शैली: %s",
+  "passmask.style.mosaic": "मोज़ेक",
+  "passmask.style.soft": "हल्का धुंधलापन",
+  "passmask.style.black": "ठोस काला",
+  "passmask.config.on": "चालू",
+  "passmask.config.off": "बंद"
+}

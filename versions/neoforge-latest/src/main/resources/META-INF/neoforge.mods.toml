@@ -1,0 +1,22 @@
+license="All Rights Reserved"
+[[mods]]
+modId="passmask"
+version="1.0"
+displayName="PassMask"
+authors="faspadio - hoziain_murki"
+logoFile="assets/faspadio-chatblur/icon.png"
+description="Hides authentication passwords in the chat input."
+[[mixins]]
+config="faspadio-chatblur.client.mixins.json"
+[[dependencies.passmask]]
+modId="neoforge"
+type="required"
+versionRange="[26.3.0.119,)"
+ordering="NONE"
+side="CLIENT"
+[[dependencies.passmask]]
+modId="minecraft"
+type="required"
+versionRange="[26.3]"
+ordering="NONE"
+side="CLIENT"

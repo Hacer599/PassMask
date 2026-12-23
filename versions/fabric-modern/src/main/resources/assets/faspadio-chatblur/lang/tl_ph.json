@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Itago ang mga karakter ng password habang nagta-type ng mga utos sa pagpapatunay ng pagkakakilanlan.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Itago ang mga password: %s",
+  "passmask.config.save_error": "Hindi mai-save ang mga setting. Aktibo pa rin ang dating setting.",
+  "passmask.narration.hidden": "Nakatago ang password",
+  "passmask.config.on": "Bukas",
+  "passmask.config.off": "Patay",
+  "passmask.config.style": "Estilo ng pagtatakip",
+  "passmask.config.style_value": "Estilo ng pagtatakip: %s",
+  "passmask.style.mosaic": "Mosaiko",
+  "passmask.style.soft": "Banayad na paglabo",
+  "passmask.style.black": "Ganap na itim"
+}

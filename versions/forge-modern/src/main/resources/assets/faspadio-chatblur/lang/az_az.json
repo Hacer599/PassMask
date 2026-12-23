@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.description": "Kimlik doğrulama əmrlərini yazarkən şifrə simvollarını gizlət.",
+  "passmask.config.enabled": "Şifrələri gizlət",
+  "passmask.config.save_error": "Parametrləri yadda saxlamaq mümkün olmadı. Əvvəlki parametr qüvvədə qalır.",
+  "passmask.narration.hidden": "Şifrə gizlədilib",
+  "passmask.config.style": "Maska üslubu",
+  "passmask.config.style_value": "Maska üslubu: %s",
+  "passmask.style.mosaic": "Mozaika",
+  "passmask.style.soft": "Yumşaq bulanıqlıq",
+  "passmask.style.black": "Bütöv qara",
+  "passmask.config.on": "Açıq",
+  "passmask.config.off": "Qapalı"
+}

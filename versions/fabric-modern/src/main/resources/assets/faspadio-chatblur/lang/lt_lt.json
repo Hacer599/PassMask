@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Slėpti slaptažodžio simbolius įvedant prisijungimo komandas.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Slėpti slaptažodžius: %s",
+  "passmask.config.save_error": "Nepavyko išsaugoti nustatymų. Ankstesnis nustatymas vis dar galioja.",
+  "passmask.narration.hidden": "Slaptažodis paslėptas",
+  "passmask.config.style": "Maskavimo stilius",
+  "passmask.config.style_value": "Maskavimo stilius: %s",
+  "passmask.style.mosaic": "Mozaika",
+  "passmask.style.soft": "Švelnus suliejimas",
+  "passmask.style.black": "Vientisa juoda",
+  "passmask.config.on": "Įjungta",
+  "passmask.config.off": "Išjungta"
+}

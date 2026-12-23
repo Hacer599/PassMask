@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Sembunyikan karakter kata sandi saat mengetik perintah autentikasi.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Sembunyikan kata sandi",
+  "passmask.config.save_error": "Tidak dapat menyimpan pengaturan. Pengaturan sebelumnya masih aktif.",
+  "passmask.narration.hidden": "Kata sandi disembunyikan",
+  "passmask.config.style": "Gaya penyamaran",
+  "passmask.config.style_value": "Gaya penyamaran: %s",
+  "passmask.style.mosaic": "Mosaik",
+  "passmask.style.soft": "Buram lembut",
+  "passmask.style.black": "Hitam pekat",
+  "passmask.config.on": "Aktif",
+  "passmask.config.off": "Nonaktif"
+}

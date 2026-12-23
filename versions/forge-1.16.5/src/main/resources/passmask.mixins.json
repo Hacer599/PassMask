@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "dev.faspadio.passmask.forge.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "passmask.refmap.json",
+  "client": ["ChatScreenMixin", "TextFieldMixin", "SuggestionsMixin", "ChatHistoryMixin"],
+  "injectors": {"defaultRequire": 1}
+}

@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.description": "Skjul adgangskodens tegn, mens du skriver godkendelseskommandoer.",
+  "passmask.config.enabled": "Skjul adgangskoder: %s",
+  "passmask.config.save_error": "Kunne ikke gemme indstillingerne. Den tidligere indstilling er stadig aktiv.",
+  "passmask.narration.hidden": "Adgangskode skjult",
+  "passmask.config.style": "Maskestil",
+  "passmask.config.style_value": "Maskestil: %s",
+  "passmask.style.mosaic": "Mosaik",
+  "passmask.style.soft": "Blød sløring",
+  "passmask.style.black": "Ensfarvet sort",
+  "passmask.config.on": "Til",
+  "passmask.config.off": "Fra"
+}

@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "ซ่อนตัวอักษรของรหัสผ่านขณะพิมพ์คำสั่งยืนยันตัวตน",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "ซ่อนรหัสผ่าน",
+  "passmask.config.on": "เปิด",
+  "passmask.config.off": "ปิด",
+  "passmask.config.save_error": "ไม่สามารถบันทึกการตั้งค่าได้ การตั้งค่าก่อนหน้ายังคงมีผลอยู่",
+  "passmask.narration.hidden": "ซ่อนรหัสผ่านแล้ว",
+  "passmask.config.style": "รูปแบบการปิดบัง",
+  "passmask.config.style_value": "รูปแบบการปิดบัง: %s",
+  "passmask.style.mosaic": "โมเสก",
+  "passmask.style.soft": "เบลอแบบนุ่มนวล",
+  "passmask.style.black": "สีดำทึบ"
+}

@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Qari xarfaha erayga sirta ah marka la qorayo amarrada xaqiijinta aqoonsiga.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Qari erayada sirta ah: %s",
+  "passmask.config.save_error": "Dejimaha lama kaydin karin. Dejintii hore ayaa weli shaqaynaysa.",
+  "passmask.narration.hidden": "Erayga sirta ah waa qarsoon yahay",
+  "passmask.config.style": "Qaabka qarinta",
+  "passmask.config.style_value": "Qaabka qarinta: %s",
+  "passmask.style.mosaic": "Farshaxan jajabyo ah",
+  "passmask.style.soft": "Mugdiyeyn khafiif ah",
+  "passmask.style.black": "Madow saafi ah",
+  "passmask.config.on": "Daaran",
+  "passmask.config.off": "Damsan"
+}

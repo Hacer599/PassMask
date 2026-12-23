@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.description": "Ukrywaj znaki hasła podczas wpisywania poleceń uwierzytelniania.",
+  "passmask.config.enabled": "Ukrywaj hasła: %s",
+  "passmask.config.save_error": "Nie udało się zapisać ustawień. Poprzednie ustawienie pozostaje aktywne.",
+  "passmask.narration.hidden": "Hasło ukryte",
+  "passmask.config.style": "Styl maskowania",
+  "passmask.config.style_value": "Styl maskowania: %s",
+  "passmask.style.mosaic": "Mozaika",
+  "passmask.style.soft": "Delikatne rozmycie",
+  "passmask.style.black": "Jednolita czerń",
+  "passmask.config.on": "Wł.",
+  "passmask.config.off": "Wył."
+}

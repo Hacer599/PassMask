@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Skryť znaky hesla pri zadávaní prihlasovacích príkazov.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Skryť heslá",
+  "passmask.config.save_error": "Nastavenia sa nepodarilo uložiť. Predchádzajúce nastavenie zostáva aktívne.",
+  "passmask.narration.hidden": "Heslo je skryté",
+  "passmask.config.style": "Štýl maskovania",
+  "passmask.config.style_value": "Štýl maskovania: %s",
+  "passmask.style.mosaic": "Mozaika",
+  "passmask.style.soft": "Jemné rozmazanie",
+  "passmask.style.black": "Jednoliata čierna",
+  "passmask.config.on": "Zapnuté",
+  "passmask.config.off": "Vypnuté"
+}

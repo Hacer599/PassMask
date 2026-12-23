@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Masquer les caractères des mots de passe lors de la saisie des commandes d’authentification.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Masquer les mots de passe: %s",
+  "passmask.config.save_error": "Impossible d’enregistrer les paramètres. Le réglage précédent reste actif.",
+  "passmask.narration.hidden": "Mot de passe masqué",
+  "passmask.config.style": "Style de masque",
+  "passmask.config.style_value": "Style de masque : %s",
+  "passmask.style.mosaic": "Mosaïque",
+  "passmask.style.soft": "Flou doux",
+  "passmask.style.black": "Noir uni",
+  "passmask.config.on": "Activé",
+  "passmask.config.off": "Désactivé"
+}

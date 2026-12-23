@@ -1,0 +1,6 @@
+passmask.config.enabled=Skrýt hesla
+passmask.config.style=Styl masky
+passmask.style.mosaic=Mozaika
+passmask.style.soft=Jemné rozostření
+passmask.style.black=Jednolitá černá
+passmask.config.save_error=Nastavení se nepodařilo uložit. Předchozí nastavení zůstává aktivní.

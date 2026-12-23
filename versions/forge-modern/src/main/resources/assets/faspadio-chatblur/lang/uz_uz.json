@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Autentifikatsiya buyruqlarini kiritishda parol belgilarini yashirish.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Parollarni yashirish",
+  "passmask.config.on": "Yoqilgan",
+  "passmask.config.off": "O‘chirilgan",
+  "passmask.config.save_error": "Sozlamalarni saqlab bo‘lmadi. Oldingi sozlama hali ham faol.",
+  "passmask.narration.hidden": "Parol yashirilgan",
+  "passmask.config.style": "Niqoblash uslubi",
+  "passmask.config.style_value": "Niqoblash uslubi: %s",
+  "passmask.style.mosaic": "Mozaika",
+  "passmask.style.soft": "Yumshoq xiralashtirish",
+  "passmask.style.black": "To‘liq qora"
+}

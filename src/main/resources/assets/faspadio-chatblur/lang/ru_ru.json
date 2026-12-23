@@ -1,0 +1,13 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Скрывайте символы пароля при вводе команд авторизации.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Скрывать пароли",
+  "passmask.config.save_error": "Не удалось сохранить настройки. Предыдущее состояние осталось активным.",
+  "passmask.narration.hidden": "Пароль скрыт",
+  "passmask.config.style": "Вид маски",
+  "passmask.config.style_value": "Вид маски: %s",
+  "passmask.style.mosaic": "Мозаика",
+  "passmask.style.soft": "Размытие",
+  "passmask.style.black": "Чёрная заливка"
+}

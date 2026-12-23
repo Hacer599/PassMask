@@ -1,0 +1,6 @@
+passmask.config.enabled=Sembunyikan kata sandi
+passmask.config.style=Gaya penyamaran
+passmask.style.mosaic=Mosaik
+passmask.style.soft=Buram lembut
+passmask.style.black=Hitam pekat
+passmask.config.save_error=Tidak dapat menyimpan pengaturan. Pengaturan sebelumnya masih aktif.

@@ -1,0 +1,6 @@
+passmask.config.enabled=Dölj lösenord
+passmask.config.style=Maskeringsstil
+passmask.style.mosaic=Mosaik
+passmask.style.soft=Mjuk oskärpa
+passmask.style.black=Helsvart
+passmask.config.save_error=Det gick inte att spara inställningarna. Den tidigare inställningen är fortfarande aktiv.

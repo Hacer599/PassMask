@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "ದೃಢೀಕರಣ ಆಜ್ಞೆಗಳನ್ನು ಟೈಪ್ ಮಾಡುವಾಗ ಗುಪ್ತಪದದ ಅಕ್ಷರಗಳನ್ನು ಮರೆಮಾಡಿ.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "ಗುಪ್ತಪದಗಳನ್ನು ಮರೆಮಾಡಿ",
+  "passmask.config.save_error": "ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಉಳಿಸಲಾಗಲಿಲ್ಲ. ಹಿಂದಿನ ಸೆಟ್ಟಿಂಗ್ ಇನ್ನೂ ಸಕ್ರಿಯವಾಗಿದೆ.",
+  "passmask.narration.hidden": "ಗುಪ್ತಪದವನ್ನು ಮರೆಮಾಡಲಾಗಿದೆ",
+  "passmask.config.style": "ಮರೆಮಾಡುವ ಶೈಲಿ",
+  "passmask.config.style_value": "ಮರೆಮಾಡುವ ಶೈಲಿ: %s",
+  "passmask.style.mosaic": "ಮೊಸಾಯಿಕ್",
+  "passmask.style.soft": "ಮೃದುವಾದ ಮಸುಕು",
+  "passmask.style.black": "ಸಂಪೂರ್ಣ ಕಪ್ಪು",
+  "passmask.config.on": "ಸಕ್ರಿಯ",
+  "passmask.config.off": "ನಿಷ್ಕ್ರಿಯ"
+}

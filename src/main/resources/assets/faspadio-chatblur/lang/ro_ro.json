@@ -1,0 +1,13 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Ascunde caracterele parolei în timpul introducerii comenzilor de autentificare.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Ascunde parolele",
+  "passmask.config.save_error": "Setările nu au putut fi salvate. Setarea anterioară rămâne activă.",
+  "passmask.narration.hidden": "Parolă ascunsă",
+  "passmask.config.style": "Stil de mascare",
+  "passmask.config.style_value": "Stil de mascare: %s",
+  "passmask.style.mosaic": "Mozaic",
+  "passmask.style.soft": "Estompare ușoară",
+  "passmask.style.black": "Negru uniform"
+}

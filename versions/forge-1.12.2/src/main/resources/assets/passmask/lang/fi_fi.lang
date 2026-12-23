@@ -1,0 +1,6 @@
+passmask.config.enabled=Piilota salasanat
+passmask.config.style=Peitteen tyyli
+passmask.style.mosaic=Mosaiikki
+passmask.style.soft=Pehmeä sumennus
+passmask.style.black=Tasainen musta
+passmask.config.save_error=Asetuksia ei voitu tallentaa. Edellinen asetus on edelleen käytössä.

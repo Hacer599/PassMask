@@ -1,0 +1,6 @@
+passmask.config.enabled=Folaigh focail faire
+passmask.config.style=Stíl an mhaisc
+passmask.style.mosaic=Mósáic
+passmask.style.soft=Doiléiriú bog
+passmask.style.black=Dubh soladach
+passmask.config.save_error=Níorbh fhéidir na socruithe a shábháil. Tá an socrú roimhe seo fós i bhfeidhm.

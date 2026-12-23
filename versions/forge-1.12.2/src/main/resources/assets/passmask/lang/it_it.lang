@@ -1,0 +1,13 @@
+passmask.config.title=PassMask
+passmask.config.commands=/login | /l | /register | /reg
+passmask.config.description=Nascondi i caratteri delle password durante la digitazione dei comandi di autenticazione.
+passmask.config.enabled=Nascondi le password
+passmask.config.save_error=Impossibile salvare le impostazioni. L’impostazione precedente rimane attiva.
+passmask.narration.hidden=Password nascosta
+passmask.config.style=Stile della maschera
+passmask.config.style_value=Stile della maschera: %s
+passmask.style.mosaic=Mosaico
+passmask.style.soft=Sfocatura leggera
+passmask.style.black=Nero uniforme
+passmask.config.on=Attivo
+passmask.config.off=Disattivo

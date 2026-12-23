@@ -1,0 +1,13 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.description": "Chavać symvaly parola padčas uvodu kamand aŭtentyfikacyi.",
+  "passmask.config.enabled": "Chavać paroli",
+  "passmask.config.save_error": "Nie ŭdałosia zachavać nałady. Papiaredniaja nałada zastajecca aktyŭnaj.",
+  "passmask.narration.hidden": "Parol schavany",
+  "passmask.config.style": "Styl maski",
+  "passmask.config.style_value": "Styl maski: %s",
+  "passmask.style.mosaic": "Mazaika",
+  "passmask.style.soft": "Miakkaje razmyćcio",
+  "passmask.style.black": "Sucełny čorny"
+}

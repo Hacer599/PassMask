@@ -1,0 +1,6 @@
+passmask.config.enabled=Απόκρυψη κωδικών πρόσβασης
+passmask.config.style=Στυλ μάσκας
+passmask.style.mosaic=Μωσαϊκό
+passmask.style.soft=Απαλή θόλωση
+passmask.style.black=Συμπαγές μαύρο
+passmask.config.save_error=Δεν ήταν δυνατή η αποθήκευση των ρυθμίσεων. Η προηγούμενη ρύθμιση παραμένει ενεργή.

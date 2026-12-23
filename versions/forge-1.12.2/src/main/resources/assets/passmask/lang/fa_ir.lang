@@ -1,0 +1,6 @@
+passmask.config.enabled=پنهان کردن گذرواژه‌ها
+passmask.config.style=سبک پوشش
+passmask.style.mosaic=موزاییکی
+passmask.style.soft=تاری ملایم
+passmask.style.black=سیاه یکدست
+passmask.config.save_error=ذخیرهٔ تنظیمات ممکن نشد. تنظیم قبلی همچنان فعال است.

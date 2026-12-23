@@ -1,0 +1,6 @@
+passmask.config.enabled=Fela lykilorð
+passmask.config.style=Stíll hulu
+passmask.style.mosaic=Mósaík
+passmask.style.soft=Mjúk móðun
+passmask.style.black=Heilsvart
+passmask.config.save_error=Ekki tókst að vista stillingar. Fyrri stilling er enn virk.

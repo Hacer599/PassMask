@@ -1,0 +1,6 @@
+passmask.config.enabled=ಗುಪ್ತಪದಗಳನ್ನು ಮರೆಮಾಡಿ
+passmask.config.style=ಮರೆಮಾಡುವ ಶೈಲಿ
+passmask.style.mosaic=ಮೊಸಾಯಿಕ್
+passmask.style.soft=ಮೃದುವಾದ ಮಸುಕು
+passmask.style.black=ಸಂಪೂರ್ಣ ಕಪ್ಪು
+passmask.config.save_error=ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಉಳಿಸಲಾಗಲಿಲ್ಲ. ಹಿಂದಿನ ಸೆಟ್ಟಿಂಗ್ ಇನ್ನೂ ಸಕ್ರಿಯವಾಗಿದೆ.

@@ -1,0 +1,13 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Litteras tesserae cela dum mandata ad identitatem probandam scribuntur.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Tesseras celare",
+  "passmask.config.save_error": "Praeferentiae servari non potuerunt. Praeferentia prior adhuc valet.",
+  "passmask.narration.hidden": "Tessera celata",
+  "passmask.config.style": "Modus celandi",
+  "passmask.config.style_value": "Modus celandi: %s",
+  "passmask.style.mosaic": "Opus tessellatum",
+  "passmask.style.soft": "Obscuratio lenis",
+  "passmask.style.black": "Totum nigrum"
+}

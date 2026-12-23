@@ -1,0 +1,6 @@
+passmask.config.enabled=Құпиясөздерді жасыру
+passmask.config.style=Бүркемелеу мәнері
+passmask.style.mosaic=Мозаика
+passmask.style.soft=Жұмсақ бұлыңғырлау
+passmask.style.black=Тұтас қара
+passmask.config.save_error=Баптауларды сақтау мүмкін болмады. Алдыңғы баптау әлі де қолданылады.

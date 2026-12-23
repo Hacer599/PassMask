@@ -1,0 +1,6 @@
+passmask.config.enabled=Нууц үг нуух
+passmask.config.style=Нуух хэлбэр
+passmask.style.mosaic=Мозайк
+passmask.style.soft=Зөөлөн бүдгэрүүлэх
+passmask.style.black=Битүү хар
+passmask.config.save_error=Тохиргоог хадгалж чадсангүй. Өмнөх тохиргоо хүчинтэй хэвээр байна.

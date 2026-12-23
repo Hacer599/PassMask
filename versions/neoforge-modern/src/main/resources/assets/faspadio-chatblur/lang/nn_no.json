@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Gøym passordteikn medan du skriv inn innloggingskommandoar.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Gøym passord",
+  "passmask.config.save_error": "Klarte ikkje å lagra innstillingane. Den førre innstillinga gjeld framleis.",
+  "passmask.narration.hidden": "Passord gøymt",
+  "passmask.config.style": "Maskeringsstil",
+  "passmask.config.style_value": "Maskeringsstil: %s",
+  "passmask.style.mosaic": "Mosaikk",
+  "passmask.style.soft": "Mjuk uskarpleik",
+  "passmask.style.black": "Heilsvart",
+  "passmask.config.on": "På",
+  "passmask.config.off": "Av"
+}

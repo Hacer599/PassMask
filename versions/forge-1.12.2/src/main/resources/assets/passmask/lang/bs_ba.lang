@@ -1,0 +1,6 @@
+passmask.config.enabled=Sakrij lozinke
+passmask.config.style=Stil maske
+passmask.style.mosaic=Mozaik
+passmask.style.soft=Blago zamućenje
+passmask.style.black=Jednobojna crna
+passmask.config.save_error=Postavke nije moguće sačuvati. Prethodna postavka ostaje aktivna.

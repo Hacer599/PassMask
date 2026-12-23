@@ -1,0 +1,13 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.description": "Хаваць сімвалы пароля падчас уводу каманд аўтэнтыфікацыі.",
+  "passmask.config.enabled": "Хаваць паролі",
+  "passmask.config.save_error": "Не ўдалося захаваць налады. Папярэдняя налада застаецца актыўнай.",
+  "passmask.narration.hidden": "Пароль схаваны",
+  "passmask.config.style": "Стыль маскі",
+  "passmask.config.style_value": "Стыль маскі: %s",
+  "passmask.style.mosaic": "Мазаіка",
+  "passmask.style.soft": "Мяккае размыццё",
+  "passmask.style.black": "Суцэльны чорны"
+}

@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.description": "Приховувати символи пароля під час введення команд автентифікації.",
+  "passmask.config.enabled": "Приховувати паролі",
+  "passmask.config.save_error": "Не вдалося зберегти налаштування. Попереднє налаштування залишається чинним.",
+  "passmask.narration.hidden": "Пароль приховано",
+  "passmask.config.style": "Стиль маски",
+  "passmask.config.style_value": "Стиль маски: %s",
+  "passmask.style.mosaic": "Мозаїка",
+  "passmask.style.soft": "М’яке розмиття",
+  "passmask.style.black": "Суцільний чорний",
+  "passmask.config.on": "Увімк.",
+  "passmask.config.off": "Вимк."
+}

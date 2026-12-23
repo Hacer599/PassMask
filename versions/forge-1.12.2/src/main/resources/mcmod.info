@@ -1,0 +1,12 @@
+[
+  {
+    "modid": "passmask",
+    "name": "PassMask",
+    "description": "A soft frosted mask for passwords in /login, /l, /register and /reg.",
+    "version": "1.0",
+    "mcversion": "1.12.2",
+    "authorList": ["faspadio - hoziain_murki"],
+    "credits": "",
+    "logoFile": "assets/faspadio-chatblur/icon.png"
+  }
+]

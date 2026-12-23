@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.description": "Skrýt znaky hesla při zadávání ověřovacích příkazů.",
+  "passmask.config.enabled": "Skrýt hesla: %s",
+  "passmask.config.save_error": "Nastavení se nepodařilo uložit. Předchozí nastavení zůstává aktivní.",
+  "passmask.narration.hidden": "Heslo je skryté",
+  "passmask.config.style": "Styl masky",
+  "passmask.config.style_value": "Styl masky: %s",
+  "passmask.style.mosaic": "Mozaika",
+  "passmask.style.soft": "Jemné rozostření",
+  "passmask.style.black": "Jednolitá černá",
+  "passmask.config.on": "Zapnuto",
+  "passmask.config.off": "Vypnuto"
+}

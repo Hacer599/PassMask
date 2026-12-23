@@ -1,0 +1,6 @@
+passmask.config.enabled=Cuddio cyfrineiriau
+passmask.config.style=Arddull y mwgwd
+passmask.style.mosaic=Mosaig
+passmask.style.soft=Niwl meddal
+passmask.style.black=Du solet
+passmask.config.save_error=Methu cadw’r gosodiadau. Mae’r gosodiad blaenorol yn dal yn weithredol.

@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Sembunyikan aksara kata laluan semasa menaip perintah pengesahan.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Sembunyikan kata laluan: %s",
+  "passmask.config.save_error": "Tetapan tidak dapat disimpan. Tetapan sebelumnya masih aktif.",
+  "passmask.narration.hidden": "Kata laluan disembunyikan",
+  "passmask.config.style": "Gaya penyamaran",
+  "passmask.config.style_value": "Gaya penyamaran: %s",
+  "passmask.style.mosaic": "Mozek",
+  "passmask.style.soft": "Kabur lembut",
+  "passmask.style.black": "Hitam penuh",
+  "passmask.config.on": "Hidup",
+  "passmask.config.off": "Mati"
+}

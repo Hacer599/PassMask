@@ -1,0 +1,13 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Нэвтрэх команд бичих үед нууц үгийн тэмдэгтүүдийг нуух.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Нууц үг нуух",
+  "passmask.config.save_error": "Тохиргоог хадгалж чадсангүй. Өмнөх тохиргоо хүчинтэй хэвээр байна.",
+  "passmask.narration.hidden": "Нууц үгийг нуусан",
+  "passmask.config.style": "Нуух хэлбэр",
+  "passmask.config.style_value": "Нуух хэлбэр: %s",
+  "passmask.style.mosaic": "Мозайк",
+  "passmask.style.soft": "Зөөлөн бүдгэрүүлэх",
+  "passmask.style.black": "Битүү хар"
+}

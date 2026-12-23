@@ -1,0 +1,13 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Թաքցնել գաղտնաբառի նիշերը նույնականացման հրամանները մուտքագրելիս։",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Թաքցնել գաղտնաբառերը",
+  "passmask.config.save_error": "Չհաջողվեց պահպանել կարգավորումները։ Նախորդ կարգավորումը դեռ գործում է։",
+  "passmask.narration.hidden": "Գաղտնաբառը թաքցված է",
+  "passmask.config.style": "Քողարկման ոճ",
+  "passmask.config.style_value": "Քողարկման ոճ: %s",
+  "passmask.style.mosaic": "Խճանկար",
+  "passmask.style.soft": "Մեղմ լղոզում",
+  "passmask.style.black": "Համատարած սև"
+}

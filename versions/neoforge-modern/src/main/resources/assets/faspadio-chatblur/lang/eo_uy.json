@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Kaŝi pasvortajn signojn dum tajpado de aŭtentigaj komandoj.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Kaŝi pasvortojn",
+  "passmask.config.on": "Jes",
+  "passmask.config.off": "Ne",
+  "passmask.config.save_error": "Ne eblis konservi la agordojn. La antaŭa agordo restas aktiva.",
+  "passmask.narration.hidden": "Pasvorto kaŝita",
+  "passmask.config.style": "Maska stilo",
+  "passmask.config.style_value": "Maska stilo: %s",
+  "passmask.style.mosaic": "Mozaiko",
+  "passmask.style.soft": "Milda malklarigo",
+  "passmask.style.black": "Unukolora nigro"
+}

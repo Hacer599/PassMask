@@ -1,0 +1,6 @@
+passmask.config.enabled=Amaga les contrasenyes
+passmask.config.style=Estil d’emmascarament
+passmask.style.mosaic=Mosaic
+passmask.style.soft=Desenfocament suau
+passmask.style.black=Negre sòlid
+passmask.config.save_error=No s’han pogut guardar els ajustos. L’ajust anterior continua actiu.

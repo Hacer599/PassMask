@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Dölj lösenordstecken när du skriver autentiseringskommandon.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Dölj lösenord: %s",
+  "passmask.config.save_error": "Det gick inte att spara inställningarna. Den tidigare inställningen är fortfarande aktiv.",
+  "passmask.narration.hidden": "Lösenordet är dolt",
+  "passmask.config.on": "På",
+  "passmask.config.off": "Av",
+  "passmask.config.style": "Maskeringsstil",
+  "passmask.config.style_value": "Maskeringsstil: %s",
+  "passmask.style.mosaic": "Mosaik",
+  "passmask.style.soft": "Mjuk oskärpa",
+  "passmask.style.black": "Helsvart"
+}

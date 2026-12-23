@@ -1,0 +1,6 @@
+passmask.config.enabled=Ocultar contrasinais
+passmask.config.style=Estilo de máscara
+passmask.style.mosaic=Mosaico
+passmask.style.soft=Desenfoque suave
+passmask.style.black=Negro uniforme
+passmask.config.save_error=Non se puido gardar a configuración. A configuración anterior segue activa.

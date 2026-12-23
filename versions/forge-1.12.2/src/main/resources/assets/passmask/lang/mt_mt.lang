@@ -1,0 +1,6 @@
+passmask.config.enabled=Aħbi l-passwords
+passmask.config.style=Stil tal-ħabi
+passmask.style.mosaic=Mużajk
+passmask.style.soft=Ċajpir ħafif
+passmask.style.black=Iswed sħiħ
+passmask.config.save_error=Ma setgħux jiġu ssejvjati s-settings. L-issettjar preċedenti għadu attiv.

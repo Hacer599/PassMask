@@ -1,0 +1,13 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Fshih karakteret e fjalëkalimit gjatë shkrimit të komandave të hyrjes.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Fshih fjalëkalimet",
+  "passmask.config.save_error": "Cilësimet nuk mund të ruheshin. Cilësimi i mëparshëm mbetet aktiv.",
+  "passmask.narration.hidden": "Fjalëkalimi është i fshehur",
+  "passmask.config.style": "Stili i maskimit",
+  "passmask.config.style_value": "Stili i maskimit: %s",
+  "passmask.style.mosaic": "Mozaik",
+  "passmask.style.soft": "Turbullim i lehtë",
+  "passmask.style.black": "E zezë e njëtrajtshme"
+}

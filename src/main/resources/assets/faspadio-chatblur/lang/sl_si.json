@@ -1,0 +1,13 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Skrij znake gesla med vnašanjem ukazov za prijavo.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Skrij gesla",
+  "passmask.config.save_error": "Nastavitev ni bilo mogoče shraniti. Prejšnja nastavitev ostaja aktivna.",
+  "passmask.narration.hidden": "Geslo je skrito",
+  "passmask.config.style": "Slog prekrivanja",
+  "passmask.config.style_value": "Slog prekrivanja: %s",
+  "passmask.style.mosaic": "Mozaik",
+  "passmask.style.soft": "Mehka zameglitev",
+  "passmask.style.black": "Enotna črna"
+}

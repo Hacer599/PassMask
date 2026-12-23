@@ -1,0 +1,13 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.description": "Ocultar os caracteres das senhas ao digitar comandos de autenticação.",
+  "passmask.config.enabled": "Ocultar senhas",
+  "passmask.config.save_error": "Não foi possível salvar as configurações. A configuração anterior continua ativa.",
+  "passmask.narration.hidden": "Senha oculta",
+  "passmask.config.style": "Estilo de máscara",
+  "passmask.config.style_value": "Estilo de máscara: %s",
+  "passmask.style.mosaic": "Mosaico",
+  "passmask.style.soft": "Desfoque suave",
+  "passmask.style.black": "Preto sólido"
+}

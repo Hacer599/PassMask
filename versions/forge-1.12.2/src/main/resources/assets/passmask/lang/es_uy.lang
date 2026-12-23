@@ -1,0 +1,6 @@
+passmask.config.enabled=Ocultar contraseñas
+passmask.config.style=Estilo de máscara
+passmask.style.mosaic=Mosaico
+passmask.style.soft=Desenfoque suave
+passmask.style.black=Negro sólido
+passmask.config.save_error=No se pudo guardar la configuración. El ajuste anterior sigue activo.

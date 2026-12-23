@@ -1,0 +1,6 @@
+passmask.config.enabled=Slēpt paroles
+passmask.config.style=Maskēšanas stils
+passmask.style.mosaic=Mozaīka
+passmask.style.soft=Maigs izpludinājums
+passmask.style.black=Vienlaidu melns
+passmask.config.save_error=Neizdevās saglabāt iestatījumus. Iepriekšējais iestatījums joprojām ir aktīvs.

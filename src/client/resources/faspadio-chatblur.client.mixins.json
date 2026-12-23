@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.faspadio.passmask.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["ChatScreenMixin", "EditBoxMixin", "CommandSuggestionsMixin", "ChatComponentMixin"],
+  "injectors": {"defaultRequire": 1}
+}

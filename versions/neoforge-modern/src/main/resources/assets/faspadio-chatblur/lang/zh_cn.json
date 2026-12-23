@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.description": "输入身份验证命令时隐藏密码字符。",
+  "passmask.config.enabled": "隐藏密码",
+  "passmask.config.save_error": "无法保存设置。原设置仍然有效。",
+  "passmask.narration.hidden": "密码已隐藏",
+  "passmask.config.style": "遮罩样式",
+  "passmask.config.style_value": "遮罩样式：%s",
+  "passmask.style.mosaic": "马赛克",
+  "passmask.style.soft": "柔和模糊",
+  "passmask.style.black": "纯黑",
+  "passmask.config.on": "开启",
+  "passmask.config.off": "关闭"
+}

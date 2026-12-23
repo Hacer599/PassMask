@@ -1,0 +1,6 @@
+passmask.config.enabled=Թաքցնել գաղտնաբառերը
+passmask.config.style=Քողարկման ոճ
+passmask.style.mosaic=Խճանկար
+passmask.style.soft=Մեղմ լղոզում
+passmask.style.black=Համատարած սև
+passmask.config.save_error=Չհաջողվեց պահպանել կարգավորումները։ Նախորդ կարգավորումը դեռ գործում է։

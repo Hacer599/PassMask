@@ -1,0 +1,6 @@
+passmask.config.enabled=Wachtwoorden verbergen
+passmask.config.style=Maskerstijl
+passmask.style.mosaic=Mozaïek
+passmask.style.soft=Zachte vervaging
+passmask.style.black=Effen zwart
+passmask.config.save_error=Instellingen konden niet worden opgeslagen. De vorige instelling blijft actief.

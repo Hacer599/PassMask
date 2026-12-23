@@ -1,0 +1,6 @@
+passmask.config.enabled=கடவுச்சொற்களை மறை
+passmask.config.style=மறைக்கும் பாணி
+passmask.style.mosaic=மொசைக்
+passmask.style.soft=மென்மையான மங்கல்
+passmask.style.black=முழுக் கருப்பு
+passmask.config.save_error=அமைப்புகளைச் சேமிக்க முடியவில்லை. முந்தைய அமைப்பு இன்னும் செயல்பாட்டில் உள்ளது.

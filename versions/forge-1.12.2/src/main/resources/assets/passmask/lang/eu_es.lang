@@ -1,0 +1,6 @@
+passmask.config.enabled=Ezkutatu pasahitzak
+passmask.config.style=Maskararen estiloa
+passmask.style.mosaic=Mosaikoa
+passmask.style.soft=Lausotze leuna
+passmask.style.black=Beltz uniformea
+passmask.config.save_error=Ezin izan dira ezarpenak gorde. Aurreko ezarpenak indarrean jarraitzen du.

@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Ẩn các ký tự mật khẩu khi nhập lệnh xác thực.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Ẩn mật khẩu",
+  "passmask.config.on": "Bật",
+  "passmask.config.off": "Tắt",
+  "passmask.config.save_error": "Không thể lưu cài đặt. Cài đặt trước đó vẫn có hiệu lực.",
+  "passmask.narration.hidden": "Đã ẩn mật khẩu",
+  "passmask.config.style": "Kiểu che",
+  "passmask.config.style_value": "Kiểu che: %s",
+  "passmask.style.mosaic": "Khảm",
+  "passmask.style.soft": "Làm mờ nhẹ",
+  "passmask.style.black": "Đen hoàn toàn"
+}

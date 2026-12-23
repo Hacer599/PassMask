@@ -1,0 +1,13 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "הסתרת תווי הסיסמה בעת הקלדת פקודות אימות.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "הסתרת סיסמאות",
+  "passmask.config.save_error": "לא ניתן לשמור את ההגדרות. ההגדרה הקודמת עדיין פעילה.",
+  "passmask.narration.hidden": "הסיסמה מוסתרת",
+  "passmask.config.style": "סגנון הסתרה",
+  "passmask.config.style_value": "סגנון הסתרה: %s",
+  "passmask.style.mosaic": "פסיפס",
+  "passmask.style.soft": "טשטוש עדין",
+  "passmask.style.black": "שחור אחיד"
+}

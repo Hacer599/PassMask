@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "faspadio-chatblur",
+  "version": "${version}",
+  "name": "PassMask",
+  "description": "A soft frosted mask for passwords in /login, /l, /register and /reg. Client-side, with a simple Mod Menu toggle.",
+  "authors": ["faspadio - hoziain_murki"],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/faspadio-chatblur/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.faspadio.passmask.PassMaskClient"],
+    "modmenu": ["dev.faspadio.passmask.integration.PassMaskModMenu"]
+  },
+  "mixins": ["faspadio-chatblur.client.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "${minecraft_version}",
+    "java": ">=25"
+  },
+  "suggests": {"modmenu": "*"}
+}

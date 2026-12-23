@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.description": "Απόκρυψη των χαρακτήρων του κωδικού πρόσβασης κατά την πληκτρολόγηση εντολών ταυτοποίησης.",
+  "passmask.config.enabled": "Απόκρυψη κωδικών πρόσβασης: %s",
+  "passmask.config.save_error": "Δεν ήταν δυνατή η αποθήκευση των ρυθμίσεων. Η προηγούμενη ρύθμιση παραμένει ενεργή.",
+  "passmask.narration.hidden": "Ο κωδικός πρόσβασης είναι κρυφός",
+  "passmask.config.style": "Στυλ μάσκας",
+  "passmask.config.style_value": "Στυλ μάσκας: %s",
+  "passmask.style.mosaic": "Μωσαϊκό",
+  "passmask.style.soft": "Απαλή θόλωση",
+  "passmask.style.black": "Συμπαγές μαύρο",
+  "passmask.config.on": "Ενεργό",
+  "passmask.config.off": "Ανενεργό"
+}

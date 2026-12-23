@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "ავტორიზაციის ბრძანებების აკრეფისას პაროლის სიმბოლოების დამალვა.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "პაროლების დამალვა",
+  "passmask.config.save_error": "პარამეტრების შენახვა ვერ მოხერხდა. წინა პარამეტრი კვლავ მოქმედებს.",
+  "passmask.narration.hidden": "პაროლი დამალულია",
+  "passmask.config.style": "შენიღბვის სტილი",
+  "passmask.config.style_value": "შენიღბვის სტილი: %s",
+  "passmask.style.mosaic": "მოზაიკა",
+  "passmask.style.soft": "რბილი დაბინდვა",
+  "passmask.style.black": "მთლიანად შავი",
+  "passmask.config.on": "ჩართული",
+  "passmask.config.off": "გამორთული"
+}

@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Passwuertzeeche beim Antippe vun Umeldungsbefeeler verstoppen.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Passwierder verstoppen",
+  "passmask.config.save_error": "D'Astellunge konnten net gespäichert ginn. Déi viregt Astellung ass nach ëmmer aktiv.",
+  "passmask.narration.hidden": "Passwuert verstoppt",
+  "passmask.config.style": "Stil vun der Maskéierung",
+  "passmask.config.style_value": "Stil vun der Maskéierung: %s",
+  "passmask.style.mosaic": "Mosaik",
+  "passmask.style.soft": "Mëll Onschäerft",
+  "passmask.style.black": "Ganz schwaarz",
+  "passmask.config.on": "Un",
+  "passmask.config.off": "Aus"
+}

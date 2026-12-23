@@ -1,0 +1,6 @@
+passmask.config.enabled=Fshih fjalëkalimet
+passmask.config.style=Stili i maskimit
+passmask.style.mosaic=Mozaik
+passmask.style.soft=Turbullim i lehtë
+passmask.style.black=E zezë e njëtrajtshme
+passmask.config.save_error=Cilësimet nuk mund të ruheshin. Cilësimi i mëparshëm mbetet aktiv.

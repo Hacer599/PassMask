@@ -1,0 +1,13 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.description": "Скриване на знаците на паролата при въвеждане на команди за удостоверяване.",
+  "passmask.config.enabled": "Скриване на паролите",
+  "passmask.config.save_error": "Настройките не можаха да бъдат запазени. Предишната настройка остава активна.",
+  "passmask.narration.hidden": "Паролата е скрита",
+  "passmask.config.style": "Стил на маската",
+  "passmask.config.style_value": "Стил на маската: %s",
+  "passmask.style.mosaic": "Мозайка",
+  "passmask.style.soft": "Меко размазване",
+  "passmask.style.black": "Плътно черно"
+}

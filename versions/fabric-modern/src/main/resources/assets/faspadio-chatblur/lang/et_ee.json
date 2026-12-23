@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Peida paroolimärgid autentimiskäskude sisestamisel.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Peida paroolid: %s",
+  "passmask.config.save_error": "Seadeid ei saanud salvestada. Eelmine seade on endiselt aktiivne.",
+  "passmask.narration.hidden": "Parool peidetud",
+  "passmask.config.on": "SEES",
+  "passmask.config.off": "VÄLJAS",
+  "passmask.config.style": "Maski stiil",
+  "passmask.config.style_value": "Maski stiil: %s",
+  "passmask.style.mosaic": "Mosaiik",
+  "passmask.style.soft": "Pehme hägu",
+  "passmask.style.black": "Ühtlane must"
+}

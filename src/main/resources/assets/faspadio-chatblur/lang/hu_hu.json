@@ -1,0 +1,13 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "A jelszó karaktereinek elrejtése a hitelesítési parancsok beírásakor.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Jelszavak elrejtése",
+  "passmask.config.save_error": "Nem sikerült menteni a beállításokat. Az előző beállítás marad érvényben.",
+  "passmask.narration.hidden": "Jelszó elrejtve",
+  "passmask.config.style": "Maszk stílusa",
+  "passmask.config.style_value": "Maszk stílusa: %s",
+  "passmask.style.mosaic": "Mozaik",
+  "passmask.style.soft": "Lágy elmosás",
+  "passmask.style.black": "Egyszínű fekete"
+}

@@ -1,0 +1,13 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.description": "Versteek wagwoordkarakters terwyl aanmeldopdragte ingetik word.",
+  "passmask.config.enabled": "Versteek wagwoorde",
+  "passmask.config.save_error": "Kon nie instellings stoor nie. Die vorige instelling bly aktief.",
+  "passmask.narration.hidden": "Wagwoord versteek",
+  "passmask.config.style": "Maskerstyl",
+  "passmask.config.style_value": "Maskerstyl: %s",
+  "passmask.style.mosaic": "Mosaïek",
+  "passmask.style.soft": "Sagte vervaging",
+  "passmask.style.black": "Soliede swart"
+}

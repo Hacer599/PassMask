@@ -1,0 +1,6 @@
+passmask.config.enabled=Passwierder verstoppen
+passmask.config.style=Stil vun der Maskéierung
+passmask.style.mosaic=Mosaik
+passmask.style.soft=Mëll Onschäerft
+passmask.style.black=Ganz schwaarz
+passmask.config.save_error=D'Astellunge konnten net gespäichert ginn. Déi viregt Astellung ass nach ëmmer aktiv.

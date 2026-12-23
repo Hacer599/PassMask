@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="All Rights Reserved"
+[[mods]]
+modId="passmask"
+version="1.0"
+displayName="PassMask"
+authors="faspadio - hoziain_murki"
+logoFile="assets/faspadio-chatblur/icon.png"
+description="A soft frosted mask for passwords in /login, /l, /register and /reg."
+[[dependencies.passmask]]
+modId="forge"
+mandatory=true
+versionRange="[36.2.42,37)"
+ordering="NONE"
+side="CLIENT"
+[[dependencies.passmask]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.16.5]"
+ordering="NONE"
+side="CLIENT"

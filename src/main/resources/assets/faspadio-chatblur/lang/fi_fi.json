@@ -1,0 +1,13 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Piilota salasanan merkit tunnistautumiskomentoja kirjoitettaessa.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Piilota salasanat",
+  "passmask.config.save_error": "Asetuksia ei voitu tallentaa. Edellinen asetus on edelleen käytössä.",
+  "passmask.narration.hidden": "Salasana piilotettu",
+  "passmask.config.style": "Peitteen tyyli",
+  "passmask.config.style_value": "Peitteen tyyli: %s",
+  "passmask.style.mosaic": "Mosaiikki",
+  "passmask.style.soft": "Pehmeä sumennus",
+  "passmask.style.black": "Tasainen musta"
+}

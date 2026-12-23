@@ -1,0 +1,60 @@
+plugins {
+    id 'net.fabricmc.fabric-loom' version "${loom_version}"
+}
+base { archivesName = "passmask-fabric-${minecraft_version}" }
+repositories {
+    maven { url = 'https://maven.terraformersmc.com/' }
+    mavenCentral()
+}
+loom {
+    splitEnvironmentSourceSets()
+    mods {
+        'faspadio-chatblur' {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.client
+        }
+    }
+}
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraft_version}"
+    implementation "net.fabricmc:fabric-loader:${loader_version}"
+    compileOnly "com.terraformersmc:modmenu:${modmenu_version}"
+    if (providers.gradleProperty('with_modmenu').map { it.toBoolean() }.getOrElse(false)) {
+        localRuntime "com.terraformersmc:modmenu:${modmenu_version}"
+    }
+}
+if (minecraft_version == '26.4') {
+    def clientSources = layout.buildDirectory.dir('generated/sources/client-26.4')
+    tasks.register('prepareClient26_4Sources', Sync) {
+        from('src/client/java') {
+            exclude 'dev/faspadio/passmask/mixin/CommandSuggestionsMixin.java'
+            exclude 'dev/faspadio/passmask/render/PasswordRenderer.java'
+            exclude 'dev/faspadio/passmask/screen/PassMaskScreen.java'
+        }
+        from('src/client/java-26.4')
+        into(clientSources)
+    }
+    sourceSets.client.java.setSrcDirs([clientSources])
+    tasks.named('compileClientJava').configure { dependsOn 'prepareClient26_4Sources' }
+    tasks.matching { it.name == 'sourcesJar' }.configureEach { dependsOn 'prepareClient26_4Sources' }
+}
+def passmaskProjectVersion = project.version.toString()
+def passmaskMinecraftVersion = minecraft_version.toString()
+
+processResources {
+    inputs.property 'version', passmaskProjectVersion
+    inputs.property 'minecraft_version', passmaskMinecraftVersion
+    filesMatching('fabric.mod.json') {
+        expand version: passmaskProjectVersion, minecraft_version: passmaskMinecraftVersion
+    }
+}
+tasks.withType(JavaCompile).configureEach {
+    options.release = 25
+    options.encoding = 'UTF-8'
+}
+java {
+    withSourcesJar()
+    sourceCompatibility = JavaVersion.VERSION_25
+    targetCompatibility = JavaVersion.VERSION_25
+}
+jar { from('LICENSE') }

@@ -1,0 +1,6 @@
+passmask.config.enabled=הסתרת סיסמאות
+passmask.config.style=סגנון הסתרה
+passmask.style.mosaic=פסיפס
+passmask.style.soft=טשטוש עדין
+passmask.style.black=שחור אחיד
+passmask.config.save_error=לא ניתן לשמור את ההגדרות. ההגדרה הקודמת עדיין פעילה.

@@ -1,0 +1,6 @@
+passmask.config.enabled=Kaŝi pasvortojn
+passmask.config.style=Maska stilo
+passmask.style.mosaic=Mozaiko
+passmask.style.soft=Milda malklarigo
+passmask.style.black=Unukolora nigro
+passmask.config.save_error=Ne eblis konservi la agordojn. La antaŭa agordo restas aktiva.

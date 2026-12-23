@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Кіру пәрмендерін терген кезде құпиясөз таңбаларын жасыру.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Құпиясөздерді жасыру",
+  "passmask.config.save_error": "Баптауларды сақтау мүмкін болмады. Алдыңғы баптау әлі де қолданылады.",
+  "passmask.narration.hidden": "Құпиясөз жасырылды",
+  "passmask.config.style": "Бүркемелеу мәнері",
+  "passmask.config.style_value": "Бүркемелеу мәнері: %s",
+  "passmask.style.mosaic": "Мозаика",
+  "passmask.style.soft": "Жұмсақ бұлыңғырлау",
+  "passmask.style.black": "Тұтас қара",
+  "passmask.config.on": "Қосулы",
+  "passmask.config.off": "Өшірулі"
+}

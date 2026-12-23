@@ -1,0 +1,13 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.description": "Passwortzeichen bei der Eingabe von Anmeldebefehlen verbergen.",
+  "passmask.config.enabled": "Passwörter verbergen",
+  "passmask.config.save_error": "Einstellungen konnten nicht gespeichert werden. Die vorherige Einstellung bleibt aktiv.",
+  "passmask.narration.hidden": "Passwort verborgen",
+  "passmask.config.style": "Maskierungsstil",
+  "passmask.config.style_value": "Maskierungsstil: %s",
+  "passmask.style.mosaic": "Mosaik",
+  "passmask.style.soft": "Weichzeichnung",
+  "passmask.style.black": "Einfarbig schwarz"
+}

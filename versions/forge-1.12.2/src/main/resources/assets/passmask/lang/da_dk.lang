@@ -1,0 +1,6 @@
+passmask.config.enabled=Skjul adgangskoder
+passmask.config.style=Maskestil
+passmask.style.mosaic=Mosaik
+passmask.style.soft=Blød sløring
+passmask.style.black=Ensfarvet sort
+passmask.config.save_error=Kunne ikke gemme indstillingerne. Den tidligere indstilling er stadig aktiv.

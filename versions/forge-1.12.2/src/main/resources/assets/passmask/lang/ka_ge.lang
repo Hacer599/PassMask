@@ -1,0 +1,6 @@
+passmask.config.enabled=პაროლების დამალვა
+passmask.config.style=შენიღბვის სტილი
+passmask.style.mosaic=მოზაიკა
+passmask.style.soft=რბილი დაბინდვა
+passmask.style.black=მთლიანად შავი
+passmask.config.save_error=პარამეტრების შენახვა ვერ მოხერხდა. წინა პარამეტრი კვლავ მოქმედებს.

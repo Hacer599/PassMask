@@ -1,0 +1,13 @@
+passmask.config.title=PassMask
+passmask.config.commands=/login | /l | /register | /reg
+passmask.config.description=認証コマンドの入力中にパスワードの文字を隠します。
+passmask.config.enabled=パスワードを隠す
+passmask.config.save_error=設定を保存できませんでした。以前の設定が引き続き適用されます。
+passmask.narration.hidden=パスワードは非表示です
+passmask.config.style=マスクのスタイル
+passmask.config.style_value=マスクのスタイル：%s
+passmask.style.mosaic=モザイク
+passmask.style.soft=ソフトぼかし
+passmask.style.black=黒一色
+passmask.config.on=オン
+passmask.config.off=オフ

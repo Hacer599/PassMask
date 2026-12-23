@@ -1,0 +1,6 @@
+passmask.config.enabled=Скрывать пароли
+passmask.config.style=Вид маски
+passmask.style.mosaic=Мозаика
+passmask.style.soft=Размытие
+passmask.style.black=Чёрная заливка
+passmask.config.save_error=Не удалось сохранить настройки. Предыдущее состояние осталось активным.

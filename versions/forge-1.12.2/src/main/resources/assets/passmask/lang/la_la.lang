@@ -1,0 +1,6 @@
+passmask.config.enabled=Tesseras celare
+passmask.config.style=Modus celandi
+passmask.style.mosaic=Opus tessellatum
+passmask.style.soft=Obscuratio lenis
+passmask.style.black=Totum nigrum
+passmask.config.save_error=Praeferentiae servari non potuerunt. Praeferentia prior adhuc valet.

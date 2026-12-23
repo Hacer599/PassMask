@@ -1,0 +1,6 @@
+passmask.config.enabled=Peida paroolid
+passmask.config.style=Maski stiil
+passmask.style.mosaic=Mosaiik
+passmask.style.soft=Pehme hägu
+passmask.style.black=Ühtlane must
+passmask.config.save_error=Seadeid ei saanud salvestada. Eelmine seade on endiselt aktiivne.

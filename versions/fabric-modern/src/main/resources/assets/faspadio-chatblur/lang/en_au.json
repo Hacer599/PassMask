@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.description": "Hide password characters when entering sign-in commands.",
+  "passmask.config.enabled": "Hide passwords: %s",
+  "passmask.config.save_error": "Could not save settings. The previous setting remains active.",
+  "passmask.narration.hidden": "Password hidden",
+  "passmask.config.style": "Mask style",
+  "passmask.config.style_value": "Mask style: %s",
+  "passmask.style.mosaic": "Mosaic",
+  "passmask.style.soft": "Soft blur",
+  "passmask.style.black": "Solid black",
+  "passmask.config.on": "On",
+  "passmask.config.off": "Off"
+}

@@ -1,0 +1,6 @@
+passmask.config.enabled=Itago ang mga password
+passmask.config.style=Estilo ng pantakip
+passmask.style.mosaic=Mosaiko
+passmask.style.soft=Banayad na paglabo
+passmask.style.black=Purong itim
+passmask.config.save_error=Hindi ma-save ang mga setting. Aktibo pa rin ang dating setting.

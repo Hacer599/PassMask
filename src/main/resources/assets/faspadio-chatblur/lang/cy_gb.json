@@ -1,0 +1,13 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.description": "Cuddio nodau cyfrinair wrth deipio gorchmynion dilysu.",
+  "passmask.config.enabled": "Cuddio cyfrineiriau",
+  "passmask.config.save_error": "Methu cadw’r gosodiadau. Mae’r gosodiad blaenorol yn dal yn weithredol.",
+  "passmask.narration.hidden": "Cyfrinair wedi’i guddio",
+  "passmask.config.style": "Arddull y mwgwd",
+  "passmask.config.style_value": "Arddull y mwgwd: %s",
+  "passmask.style.mosaic": "Mosaig",
+  "passmask.style.soft": "Niwl meddal",
+  "passmask.style.black": "Du solet"
+}

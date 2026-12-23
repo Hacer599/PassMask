@@ -1,0 +1,6 @@
+passmask.config.enabled=ซ่อนรหัสผ่าน
+passmask.config.style=รูปแบบการปิดบัง
+passmask.style.mosaic=โมเสก
+passmask.style.soft=เบลอแบบนุ่มนวล
+passmask.style.black=สีดำทึบ
+passmask.config.save_error=ไม่สามารถบันทึกการตั้งค่าได้ การตั้งค่าก่อนหน้ายังคงมีผลอยู่

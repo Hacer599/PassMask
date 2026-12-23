@@ -1,0 +1,13 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Сакривај знакове лозинке током уноса команди за пријављивање.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Сакриј лозинке",
+  "passmask.config.save_error": "Није могуће сачувати подешавања. Претходно подешавање је и даље активно.",
+  "passmask.narration.hidden": "Лозинка је сакривена",
+  "passmask.config.style": "Стил маскирања",
+  "passmask.config.style_value": "Стил маскирања: %s",
+  "passmask.style.mosaic": "Мозаик",
+  "passmask.style.soft": "Благо замућење",
+  "passmask.style.black": "Потпуно црно"
+}

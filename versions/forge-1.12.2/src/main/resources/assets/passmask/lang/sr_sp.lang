@@ -1,0 +1,6 @@
+passmask.config.enabled=Сакриј лозинке
+passmask.config.style=Стил маскирања
+passmask.style.mosaic=Мозаик
+passmask.style.soft=Благо замућење
+passmask.style.black=Потпуно црно
+passmask.config.save_error=Није могуће сачувати подешавања. Претходно подешавање је и даље активно.

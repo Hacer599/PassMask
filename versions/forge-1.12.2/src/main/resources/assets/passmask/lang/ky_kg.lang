@@ -1,0 +1,6 @@
+passmask.config.enabled=Сырсөздөрдү жашыруу
+passmask.config.style=Жашыруу стили
+passmask.style.mosaic=Мозаика
+passmask.style.soft=Жумшак бүдөмүктөө
+passmask.style.black=Туташ кара
+passmask.config.save_error=Жөндөөлөрдү сактоо мүмкүн болгон жок. Мурунку жөндөө дагы эле колдонулууда.

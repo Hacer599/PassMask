@@ -1,0 +1,6 @@
+passmask.config.enabled=Parollarni yashirish
+passmask.config.style=Niqoblash uslubi
+passmask.style.mosaic=Mozaika
+passmask.style.soft=Yumshoq xiralashtirish
+passmask.style.black=To‘liq qora
+passmask.config.save_error=Sozlamalarni saqlab bo‘lmadi. Oldingi sozlama hali ham faol.

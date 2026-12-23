@@ -1,0 +1,15 @@
+{
+  "passmask.config.title": "PassMask",
+  "passmask.config.description": "Aħbi l-karattri tal-password waqt li tittajpja kmandi ta' awtentikazzjoni.",
+  "passmask.config.commands": "/login | /l | /register | /reg",
+  "passmask.config.enabled": "Aħbi l-passwords: %s",
+  "passmask.config.save_error": "Ma setgħux jiġu ssejvjati s-settings. L-issettjar preċedenti għadu attiv.",
+  "passmask.narration.hidden": "Il-password hija moħbija",
+  "passmask.config.style": "Stil tal-ħabi",
+  "passmask.config.style_value": "Stil tal-ħabi: %s",
+  "passmask.style.mosaic": "Mużajk",
+  "passmask.style.soft": "Ċajpir ħafif",
+  "passmask.style.black": "Iswed sħiħ",
+  "passmask.config.on": "Mixgħul",
+  "passmask.config.off": "Mitfi"
+}

@@ -1,0 +1,6 @@
+passmask.config.enabled=Skrij gesla
+passmask.config.style=Slog prekrivanja
+passmask.style.mosaic=Mozaik
+passmask.style.soft=Mehka zameglitev
+passmask.style.black=Enotna črna
+passmask.config.save_error=Nastavitev ni bilo mogoče shraniti. Prejšnja nastavitev ostaja aktivna.

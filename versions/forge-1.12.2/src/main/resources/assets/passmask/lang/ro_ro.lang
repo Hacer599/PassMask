@@ -1,0 +1,6 @@
+passmask.config.enabled=Ascunde parolele
+passmask.config.style=Stil de mascare
+passmask.style.mosaic=Mozaic
+passmask.style.soft=Estompare ușoară
+passmask.style.black=Negru uniform
+passmask.config.save_error=Setările nu au putut fi salvate. Setarea anterioară rămâne activă.
