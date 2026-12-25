@@ -2,9 +2,7 @@
 
 PassMask hides password arguments in the standard Minecraft chat input as you type. It recognizes "/login", "/l", "/register" and "/reg", including the confirmation password. It leaves the command sent to the server unchanged.
 
-## Setup
-
-Install the PassMask 1.0 JAR for your loader and Minecraft version in the client's `mods` folder. Do not install the sources JAR.
+## Mask styles
 
 Masking starts enabled. Choose Mosaic, Soft blur or Solid black. All three replace the password glyphs with an opaque texture. Soft blur never uses the password as an image source.
 
@@ -23,7 +21,7 @@ Mask width and cursor position can reveal approximate password length. PassMask 
 | Fabric | 1.21.1, 1.21.4, 1.21.5, 1.21.8, 1.21.11 | 21 | Passed |
 | Forge | 1.12.2, 1.16.5 | 8 | Passed |
 | Forge | 1.20.1 | 17 | Passed |
-| Forge | 26.4 | 25 | Incomplete |
+| Forge | 26.4 | 25 | Compiled against Forge 67.0.6 binaries |
 | NeoForge | 1.21.1 | 21 | Passed |
 | NeoForge | 26.3 | 25 | Passed |
 
